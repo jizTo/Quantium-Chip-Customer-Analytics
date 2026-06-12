@@ -1,0 +1,362 @@
+{
+  "data_profile": {
+    "rows": 264834,
+    "columns": 12,
+    "dtypes": {
+      "LYLTY_CARD_NBR": "int64",
+      "DATE": "object",
+      "STORE_NBR": "int64",
+      "TXN_ID": "int64",
+      "PROD_NBR": "int64",
+      "PROD_NAME": "object",
+      "PROD_QTY": "int64",
+      "TOT_SALES": "float64",
+      "PACK_SIZE": "int64",
+      "BRAND": "object",
+      "LIFESTAGE": "object",
+      "PREMIUM_CUSTOMER": "object"
+    },
+    "missing_values": {
+      "LYLTY_CARD_NBR": 0,
+      "DATE": 0,
+      "STORE_NBR": 0,
+      "TXN_ID": 0,
+      "PROD_NBR": 0,
+      "PROD_NAME": 0,
+      "PROD_QTY": 0,
+      "TOT_SALES": 0,
+      "PACK_SIZE": 0,
+      "BRAND": 0,
+      "LIFESTAGE": 0,
+      "PREMIUM_CUSTOMER": 0
+    },
+    "duplicate_rows": 1,
+    "rows_after_duplicate_removal": 264833,
+    "date_min": "2018-07-01",
+    "date_max": "2019-06-30",
+    "stores": 272
+  },
+  "controls": {
+    "77": 233,
+    "86": 155,
+    "88": 237
+  },
+  "control_scores": {
+    "77": [
+      {
+        "TRIAL_STORE": 77,
+        "CONTROL_STORE": 233,
+        "SALES_CORRELATION": 0.9037741879865313,
+        "CUSTOMER_CORRELATION": 0.9903577884027611,
+        "CORRELATION_SCORE": 0.9470659881946462,
+        "SALES_MAGNITUDE": 0.9870908675140451,
+        "CUSTOMER_MAGNITUDE": 0.9927733051262463,
+        "MAGNITUDE_SCORE": 0.9899320863201457,
+        "COMBINED_SCORE": 0.968499037257396,
+        "RANK": 1
+      },
+      {
+        "TRIAL_STORE": 77,
+        "CONTROL_STORE": 41,
+        "SALES_CORRELATION": 0.7832318677219252,
+        "CUSTOMER_CORRELATION": 0.8442194902586297,
+        "CORRELATION_SCORE": 0.8137256789902775,
+        "SALES_MAGNITUDE": 0.9669173027588899,
+        "CUSTOMER_MAGNITUDE": 0.9746392388307897,
+        "MAGNITUDE_SCORE": 0.9707782707948398,
+        "COMBINED_SCORE": 0.8922519748925586,
+        "RANK": 2
+      },
+      {
+        "TRIAL_STORE": 77,
+        "CONTROL_STORE": 17,
+        "SALES_CORRELATION": 0.8426683602788766,
+        "CUSTOMER_CORRELATION": 0.7473077598310776,
+        "CORRELATION_SCORE": 0.794988060054977,
+        "SALES_MAGNITUDE": 0.8823144583396563,
+        "CUSTOMER_MAGNITUDE": 0.9624952991791103,
+        "MAGNITUDE_SCORE": 0.9224048787593833,
+        "COMBINED_SCORE": 0.8586964694071801,
+        "RANK": 3
+      },
+      {
+        "TRIAL_STORE": 77,
+        "CONTROL_STORE": 254,
+        "SALES_CORRELATION": 0.5771084892405692,
+        "CUSTOMER_CORRELATION": 0.9162083896362013,
+        "CORRELATION_SCORE": 0.7466584394383853,
+        "SALES_MAGNITUDE": 0.9244682177720023,
+        "CUSTOMER_MAGNITUDE": 0.9371311949809903,
+        "MAGNITUDE_SCORE": 0.9307997063764963,
+        "COMBINED_SCORE": 0.8387290729074408,
+        "RANK": 4
+      },
+      {
+        "TRIAL_STORE": 77,
+        "CONTROL_STORE": 115,
+        "SALES_CORRELATION": 0.6891588204916099,
+        "CUSTOMER_CORRELATION": 0.7188817542625743,
+        "CORRELATION_SCORE": 0.7040202873770921,
+        "SALES_MAGNITUDE": 0.9345762141739484,
+        "CUSTOMER_MAGNITUDE": 0.9659160413030383,
+        "MAGNITUDE_SCORE": 0.9502461277384934,
+        "COMBINED_SCORE": 0.8271332075577927,
+        "RANK": 5
+      }
+    ],
+    "86": [
+      {
+        "TRIAL_STORE": 86,
+        "CONTROL_STORE": 155,
+        "SALES_CORRELATION": 0.8778816901365498,
+        "CUSTOMER_CORRELATION": 0.9428756256686046,
+        "CORRELATION_SCORE": 0.9103786579025772,
+        "SALES_MAGNITUDE": 0.9647815810196944,
+        "CUSTOMER_MAGNITUDE": 0.9850372854242264,
+        "MAGNITUDE_SCORE": 0.9749094332219603,
+        "COMBINED_SCORE": 0.9426440455622688,
+        "RANK": 1
+      },
+      {
+        "TRIAL_STORE": 86,
+        "CONTROL_STORE": 109,
+        "SALES_CORRELATION": 0.7882995395926908,
+        "CUSTOMER_CORRELATION": 0.7707780469374134,
+        "CORRELATION_SCORE": 0.7795387932650522,
+        "SALES_MAGNITUDE": 0.9638101357255761,
+        "CUSTOMER_MAGNITUDE": 0.9659397304316991,
+        "MAGNITUDE_SCORE": 0.9648749330786376,
+        "COMBINED_SCORE": 0.8722068631718449,
+        "RANK": 2
+      },
+      {
+        "TRIAL_STORE": 86,
+        "CONTROL_STORE": 114,
+        "SALES_CORRELATION": 0.7344154920107472,
+        "CUSTOMER_CORRELATION": 0.8553390499905145,
+        "CORRELATION_SCORE": 0.7948772710006309,
+        "SALES_MAGNITUDE": 0.9210210340273,
+        "CUSTOMER_MAGNITUDE": 0.9355083331174876,
+        "MAGNITUDE_SCORE": 0.9282646835723938,
+        "COMBINED_SCORE": 0.8615709772865123,
+        "RANK": 3
+      },
+      {
+        "TRIAL_STORE": 86,
+        "CONTROL_STORE": 138,
+        "SALES_CORRELATION": 0.7598637683047484,
+        "CUSTOMER_CORRELATION": 0.7497007395374065,
+        "CORRELATION_SCORE": 0.7547822539210775,
+        "SALES_MAGNITUDE": 0.9254342604361961,
+        "CUSTOMER_MAGNITUDE": 0.9280312250584828,
+        "MAGNITUDE_SCORE": 0.9267327427473395,
+        "COMBINED_SCORE": 0.8407574983342085,
+        "RANK": 4
+      },
+      {
+        "TRIAL_STORE": 86,
+        "CONTROL_STORE": 225,
+        "SALES_CORRELATION": 0.6175328448495054,
+        "CUSTOMER_CORRELATION": 0.7337914092270275,
+        "CORRELATION_SCORE": 0.6756621270382664,
+        "SALES_MAGNITUDE": 0.9580596225924751,
+        "CUSTOMER_MAGNITUDE": 0.967366655849241,
+        "MAGNITUDE_SCORE": 0.9627131392208581,
+        "COMBINED_SCORE": 0.8191876331295622,
+        "RANK": 5
+      }
+    ],
+    "88": [
+      {
+        "TRIAL_STORE": 88,
+        "CONTROL_STORE": 237,
+        "SALES_CORRELATION": 0.30847922173190434,
+        "CUSTOMER_CORRELATION": 0.9473262390629104,
+        "CORRELATION_SCORE": 0.6279027303974074,
+        "SALES_MAGNITUDE": 0.9600098841160926,
+        "CUSTOMER_MAGNITUDE": 0.99428392938486,
+        "MAGNITUDE_SCORE": 0.9771469067504763,
+        "COMBINED_SCORE": 0.8025248185739419,
+        "RANK": 1
+      },
+      {
+        "TRIAL_STORE": 88,
+        "CONTROL_STORE": 178,
+        "SALES_CORRELATION": 0.7318567026263824,
+        "CUSTOMER_CORRELATION": 0.9394660416930009,
+        "CORRELATION_SCORE": 0.8356613721596916,
+        "SALES_MAGNITUDE": 0.6987661257474854,
+        "CUSTOMER_MAGNITUDE": 0.8268292415026836,
+        "MAGNITUDE_SCORE": 0.7627976836250845,
+        "COMBINED_SCORE": 0.799229527892388,
+        "RANK": 2
+      },
+      {
+        "TRIAL_STORE": 88,
+        "CONTROL_STORE": 69,
+        "SALES_CORRELATION": 0.45002866235685596,
+        "CUSTOMER_CORRELATION": 0.815792005475757,
+        "CORRELATION_SCORE": 0.6329103339163065,
+        "SALES_MAGNITUDE": 0.7108661323336151,
+        "CUSTOMER_MAGNITUDE": 0.8751747237234132,
+        "MAGNITUDE_SCORE": 0.7930204280285141,
+        "COMBINED_SCORE": 0.7129653809724104,
+        "RANK": 3
+      },
+      {
+        "TRIAL_STORE": 88,
+        "CONTROL_STORE": 113,
+        "SALES_CORRELATION": 0.4957630545079048,
+        "CUSTOMER_CORRELATION": 0.862632350900331,
+        "CORRELATION_SCORE": 0.6791977027041178,
+        "SALES_MAGNITUDE": 0.6856012452367121,
+        "CUSTOMER_MAGNITUDE": 0.7894392179124454,
+        "MAGNITUDE_SCORE": 0.7375202315745788,
+        "COMBINED_SCORE": 0.7083589671393483,
+        "RANK": 4
+      },
+      {
+        "TRIAL_STORE": 88,
+        "CONTROL_STORE": 201,
+        "SALES_CORRELATION": 0.4927349840222274,
+        "CUSTOMER_CORRELATION": 0.5113021023604992,
+        "CORRELATION_SCORE": 0.5020185431913633,
+        "SALES_MAGNITUDE": 0.8766334399738831,
+        "CUSTOMER_MAGNITUDE": 0.926770286415586,
+        "MAGNITUDE_SCORE": 0.9017018631947346,
+        "COMBINED_SCORE": 0.701860203193049,
+        "RANK": 5
+      }
+    ]
+  },
+  "metric_summary": [
+    {
+      "trial_store": 77,
+      "control_store": 233,
+      "metric": "TOT_SALES",
+      "scaling_factor": 1.023617303289553,
+      "pretrial_std_pct_difference": 0.09958646884078388,
+      "degrees_freedom": 6,
+      "critical_value_95pct": 1.9431802805153022,
+      "trial_period_uplift_pct": 0.26154686500862806,
+      "significant_months": [
+        201903,
+        201904
+      ],
+      "negative_significant_months": []
+    },
+    {
+      "trial_store": 77,
+      "control_store": 233,
+      "metric": "N_CUSTOMERS",
+      "scaling_factor": 1.0033557046979866,
+      "pretrial_std_pct_difference": 0.02743996009077893,
+      "degrees_freedom": 6,
+      "critical_value_95pct": 1.9431802805153022,
+      "trial_period_uplift_pct": 0.23065290097426208,
+      "significant_months": [
+        201903,
+        201904
+      ],
+      "negative_significant_months": []
+    },
+    {
+      "trial_store": 86,
+      "control_store": 155,
+      "metric": "TOT_SALES",
+      "scaling_factor": 0.9700651481287743,
+      "pretrial_std_pct_difference": 0.03768532790008376,
+      "degrees_freedom": 6,
+      "critical_value_95pct": 1.9431802805153022,
+      "trial_period_uplift_pct": 0.13150143573636974,
+      "significant_months": [
+        201903
+      ],
+      "negative_significant_months": []
+    },
+    {
+      "trial_store": 86,
+      "control_store": 155,
+      "metric": "N_CUSTOMERS",
+      "scaling_factor": 1.0,
+      "pretrial_std_pct_difference": 0.019159180382211954,
+      "degrees_freedom": 6,
+      "critical_value_95pct": 1.9431802805153022,
+      "trial_period_uplift_pct": 0.13541666666666666,
+      "significant_months": [
+        201902,
+        201903,
+        201904
+      ],
+      "negative_significant_months": []
+    },
+    {
+      "trial_store": 88,
+      "control_store": 237,
+      "metric": "TOT_SALES",
+      "scaling_factor": 1.001558330664959,
+      "pretrial_std_pct_difference": 0.05724965451900225,
+      "degrees_freedom": 6,
+      "critical_value_95pct": 1.9431802805153022,
+      "trial_period_uplift_pct": 0.12115730876723198,
+      "significant_months": [
+        201903,
+        201904
+      ],
+      "negative_significant_months": []
+    },
+    {
+      "trial_store": 88,
+      "control_store": 237,
+      "metric": "N_CUSTOMERS",
+      "scaling_factor": 0.9943502824858758,
+      "pretrial_std_pct_difference": 0.015837873803830577,
+      "degrees_freedom": 6,
+      "critical_value_95pct": 1.9431802805153022,
+      "trial_period_uplift_pct": 0.06354296388542954,
+      "significant_months": [
+        201903,
+        201904
+      ],
+      "negative_significant_months": []
+    }
+  ],
+  "comparative_summary": [
+    {
+      "TRIAL_STORE": 77,
+      "CONTROL_STORE": 233,
+      "SALES_UPLIFT_PCT": 26.154686500862805,
+      "CUSTOMER_UPLIFT_PCT": 23.065290097426207,
+      "SALES_SIGNIFICANT_MONTHS": "201903, 201904",
+      "CUSTOMER_SIGNIFICANT_MONTHS": "201903, 201904",
+      "CONTROL_MATCH_SCORE": 0.968499037257396,
+      "SALES_CORRELATION": 0.9037741879865313,
+      "SIGNIFICANT": "Yes",
+      "RECOMMENDATION": "Roll out / retain trial layout"
+    },
+    {
+      "TRIAL_STORE": 86,
+      "CONTROL_STORE": 155,
+      "SALES_UPLIFT_PCT": 13.150143573636974,
+      "CUSTOMER_UPLIFT_PCT": 13.541666666666666,
+      "SALES_SIGNIFICANT_MONTHS": "201903",
+      "CUSTOMER_SIGNIFICANT_MONTHS": "201902, 201903, 201904",
+      "CONTROL_MATCH_SCORE": 0.9426440455622688,
+      "SALES_CORRELATION": 0.8778816901365498,
+      "SIGNIFICANT": "Yes",
+      "RECOMMENDATION": "Roll out / retain trial layout"
+    },
+    {
+      "TRIAL_STORE": 88,
+      "CONTROL_STORE": 237,
+      "SALES_UPLIFT_PCT": 12.115730876723198,
+      "CUSTOMER_UPLIFT_PCT": 6.354296388542954,
+      "SALES_SIGNIFICANT_MONTHS": "201903, 201904",
+      "CUSTOMER_SIGNIFICANT_MONTHS": "201903, 201904",
+      "CONTROL_MATCH_SCORE": 0.8025248185739419,
+      "SALES_CORRELATION": 0.30847922173190434,
+      "SIGNIFICANT": "Yes",
+      "RECOMMENDATION": "Promising; validate with extended test"
+    }
+  ]
+}

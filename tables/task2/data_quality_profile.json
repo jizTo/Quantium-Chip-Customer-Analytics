@@ -1,0 +1,37 @@
+{
+  "rows": 264834,
+  "columns": 12,
+  "dtypes": {
+    "LYLTY_CARD_NBR": "int64",
+    "DATE": "object",
+    "STORE_NBR": "int64",
+    "TXN_ID": "int64",
+    "PROD_NBR": "int64",
+    "PROD_NAME": "object",
+    "PROD_QTY": "int64",
+    "TOT_SALES": "float64",
+    "PACK_SIZE": "int64",
+    "BRAND": "object",
+    "LIFESTAGE": "object",
+    "PREMIUM_CUSTOMER": "object"
+  },
+  "missing_values": {
+    "LYLTY_CARD_NBR": 0,
+    "DATE": 0,
+    "STORE_NBR": 0,
+    "TXN_ID": 0,
+    "PROD_NBR": 0,
+    "PROD_NAME": 0,
+    "PROD_QTY": 0,
+    "TOT_SALES": 0,
+    "PACK_SIZE": 0,
+    "BRAND": 0,
+    "LIFESTAGE": 0,
+    "PREMIUM_CUSTOMER": 0
+  },
+  "duplicate_rows": 1,
+  "rows_after_duplicate_removal": 264833,
+  "date_min": "2018-07-01",
+  "date_max": "2019-06-30",
+  "stores": 272
+}

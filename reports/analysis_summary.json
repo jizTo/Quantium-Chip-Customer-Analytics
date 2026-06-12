@@ -1,0 +1,50 @@
+{
+  "total_sales": 1805171.7,
+  "total_customers": 71287,
+  "total_transactions": 245255,
+  "total_packets": 470397,
+  "highest_sales_segment": "OLDER FAMILIES | Budget",
+  "highest_sales_segment_sales": 156863.75,
+  "highest_sales_segment_share_pct": 8.69,
+  "largest_customer_segment": "YOUNG SINGLES/COUPLES | Mainstream",
+  "top_brand": "KETTLE",
+  "top_brand_sales": 390239.8,
+  "top_pack_size_g": 175,
+  "cleaning_audit": {
+    "transaction_rows_initial": 264836,
+    "customer_rows_initial": 72637,
+    "exact_duplicates_removed": 1,
+    "invalid_rows_removed": 0,
+    "commercial_customer_ids": [
+      226000
+    ],
+    "commercial_rows_removed": 2,
+    "salsa_rows_removed": 18094,
+    "transaction_rows_final": 246739,
+    "customer_duplicate_ids_removed": 0,
+    "invalid_lifestage_values": 0,
+    "invalid_premium_values": 0,
+    "customer_rows_final": 72637,
+    "date_min": "2018-07-01",
+    "date_max": "2019-06-30"
+  },
+  "statistical_tests": {
+    "top_segment": "OLDER FAMILIES | Budget",
+    "quantity": {
+      "top_mean": 1.945384400855257,
+      "rest_mean": 1.9027372627372627,
+      "difference": 0.042647138117994254,
+      "t_statistic": 19.882518461954533,
+      "p_value": 2.375599665094673e-87,
+      "significant_at_5pct": true
+    },
+    "price_per_unit": {
+      "top_mean": 3.7453402435623313,
+      "rest_mean": 3.8407369963369953,
+      "difference": -0.09539675277466397,
+      "t_statistic": -12.179084137134632,
+      "p_value": 4.990866652389575e-34,
+      "significant_at_5pct": true
+    }
+  }
+}
